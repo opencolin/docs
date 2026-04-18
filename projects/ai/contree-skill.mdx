@@ -1,0 +1,184 @@
+---
+title: ConTree Skill
+description: Claude Code skill for sandboxed container execution
+---
+
+# 🧠 ConTree Skill
+
+**Claude Code skill for using ConTree — sandboxed container execution with Git-like branching**
+
+Execute code safely in sandboxed containers with full version control capabilities.
+
+## Overview
+
+ConTree Skill brings powerful sandboxed execution to Claude Code. Run code, experiments, and deployments in isolated containers with Git-like branching for reproducibility and safety.
+
+## Features
+
+- **Sandboxed Execution** — Code runs in isolated containers
+- **Git-like Branching** — Create branches for safe experimentation
+- **Rollback Capabilities** — Revert to previous states instantly
+- **State Management** — Preserve state across executions
+- **Multi-Container** — Run multiple isolated environments
+- **Resource Control** — Limit CPU, memory, and network
+
+## Installation
+
+```bash
+claude-code install contree-skill
+```
+
+## Quick Start
+
+### Create a New Environment
+
+```bash
+contree create --name my-sandbox --image python:3.11
+```
+
+### Execute Code
+
+```bash
+contree run --env my-sandbox "python train.py"
+```
+
+### Create a Branch
+
+```bash
+contree branch --env my-sandbox --from main --name experiment-v2
+```
+
+### Merge Changes
+
+```bash
+contree merge --env my-sandbox --source experiment-v2 --target main
+```
+
+## Core Concepts
+
+### Environments
+Isolated container instances where code executes. Each has:
+- Dedicated resources
+- Own filesystem
+- Independent state
+- History/branching
+
+### Branches
+Snapshots of container state:
+- Experimental work
+- Version control
+- Easy rollback
+- Parallel execution
+
+### Snapshots
+Point-in-time captures:
+- Before running risky code
+- After successful executions
+- For reproducibility
+- Lightweight storage
+
+## Common Workflows
+
+### Experiment Safely
+
+```bash
+# Create a branch for experimentation
+contree branch my-sandbox --name exp-gpu
+
+# Run risky code
+contree run my-sandbox@exp-gpu "python unproven_algorithm.py"
+
+# If successful, merge back
+contree merge my-sandbox --source exp-gpu --target main
+
+# If failed, just discard the branch
+contree branch delete my-sandbox exp-gpu
+```
+
+### Version Training Models
+
+```bash
+# Create training environment
+contree create train-env --image pytorch:latest
+
+# Take snapshot before training
+contree snapshot train-env --name before-v1
+
+# Run training
+contree run train-env "python train.py"
+
+# Save successful result
+contree snapshot train-env --name after-v1
+
+# Compare or rollback if needed
+contree rollback train-env --snapshot before-v1
+```
+
+### Deploy Safely
+
+```bash
+# Test deployment in branch
+contree branch my-sandbox --name deploy-test
+
+contree run my-sandbox@deploy-test "npm run build && npm start"
+
+# If all works, merge to main
+contree merge my-sandbox --source deploy-test --target main
+```
+
+## Resource Limits
+
+Control resource usage:
+
+```bash
+contree create my-app \
+  --cpu 4 \
+  --memory 8GB \
+  --network limited \
+  --timeout 3600
+```
+
+## Monitoring
+
+Track execution:
+
+```bash
+# View environment status
+contree status my-sandbox
+
+# View history
+contree log my-sandbox
+
+# View resource usage
+contree usage my-sandbox
+```
+
+## Integration with Claude Code
+
+Use directly in Claude Code workflows:
+
+```typescript
+const contree = require('contree-skill');
+
+// Create and run safely
+const result = await contree.run({
+  env: 'my-app',
+  command: 'npm test',
+  branch: 'test-v1'
+});
+
+// Merge if successful
+if (result.success) {
+  await contree.merge('my-app', 'test-v1', 'main');
+}
+```
+
+## Links
+
+- **Repository**: [github.com/opencolin/contree-skill](https://github.com/opencolin/contree-skill)
+- **ConTree Docs**: [contree.dev](https://contree.dev)
+- **Claude Code**: [claude.com/code](https://claude.com/code)
+
+---
+
+*ConTree brings container-based safety and version control to your code execution.*

@@ -1,0 +1,121 @@
+---
+title: OpenClaude
+description: Claude Code for any LLM
+---
+
+# 🎨 OpenClaude
+
+**Claude Code opened to any LLM — OpenAI, Gemini, DeepSeek, Ollama, and 200+ models**
+
+Use Claude Code's powerful interface and capabilities with any LLM via an OpenAI-compatible API shim.
+
+## Overview
+
+OpenClaude is an abstraction layer that brings Claude Code's capabilities to any language model. Whether you prefer OpenAI's GPT, Google's Gemini, open-source models via Ollama, or any OpenAI-compatible API, OpenClaude works seamlessly.
+
+## Features
+
+- **Universal LLM Support** — 200+ models via OpenAI-compatible API
+- **Claude Code Compatible** — Use Claude Code's powerful interface
+- **Easy Switching** — Change models without changing code
+- **Cost Optimization** — Use cheaper models for simple tasks
+- **Local LLMs** — Run models locally with Ollama or similar
+- **Custom Models** — Bring your own models
+
+## Supported LLMs
+
+- **OpenAI** — GPT-4, GPT-3.5-turbo
+- **Google** — Gemini Pro, Gemini Ultra
+- **Anthropic** — Claude models
+- **Open Source** — Llama, Mistral, and many others via Ollama
+- **Custom** — Any OpenAI-compatible API endpoint
+
+## Getting Started
+
+```bash
+git clone https://github.com/opencolin/openclaude
+cd openclaude
+npm install
+npm run dev
+```
+
+### Configuration
+
+```javascript
+const claude = new OpenClaude({
+  provider: 'openai', // or 'gemini', 'ollama', etc.
+  model: 'gpt-4',
+  apiKey: process.env.OPENAI_API_KEY,
+});
+
+const response = await claude.ask('Write a function to...);
+```
+
+## Provider Configuration
+
+### OpenAI
+```javascript
+{ provider: 'openai', model: 'gpt-4', apiKey: '...' }
+```
+
+### Gemini
+```javascript
+{ provider: 'gemini', model: 'gemini-pro', apiKey: '...' }
+```
+
+### Ollama (Local)
+```javascript
+{ provider: 'ollama', model: 'mistral:latest', baseUrl: 'http://localhost:11434' }
+```
+
+### Custom API
+```javascript
+{ provider: 'custom', model: 'your-model', baseUrl: 'https://api.example.com' }
+```
+
+## Use Cases
+
+- **Cost Optimization** — Use cheaper models for simple tasks, Claude for complex ones
+- **Experimentation** — Test different models without rewriting code
+- **Privacy** — Run models locally without sending data to cloud
+- **Flexibility** — Choose best model for each task
+- **No Vendor Lock-in** — Never be stuck with one provider
+
+## Architecture
+
+OpenClaude provides a compatibility layer between Claude Code and any OpenAI-compatible API:
+
+```
+Claude Code Interface
+        ↓
+   OpenClaude
+        ↓
+[OpenAI | Gemini | Ollama | Custom]
+```
+
+## API Reference
+
+### Core Methods
+
+- `ask(prompt)` — Send a query to the model
+- `code(task)` — Generate code
+- `explain(code)` — Explain code
+- `review(code)` — Review and suggest improvements
+- `test(code)` — Generate tests
+
+## Performance Tips
+
+- Cache model responses when possible
+- Use streaming for long responses
+- Batch requests when applicable
+- Monitor token usage and costs
+
+## Links
+
+- **Repository**: [github.com/opencolin/openclaude](https://github.com/opencolin/openclaude)
+- **API Docs**: [In repository](https://github.com/opencolin/openclaude/tree/main/docs)
+- **Examples**: [See examples](https://github.com/opencolin/openclaude/tree/main/examples)
+
+---
+
+*OpenClaude brings Claude Code's power to any LLM. Maximum flexibility, minimum lock-in.*

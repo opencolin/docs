@@ -1,0 +1,155 @@
+---
+title: Nebius Skill
+description: Dual-compatible Claude Code + OpenClaw skill for Nebius AI Cloud
+---
+
+# 🧠 Nebius Skill
+
+**Dual-compatible Claude Code + OpenClaw skill for managing Nebius AI Cloud infrastructure via CLI**
+
+A powerful skill for both Claude Code and OpenClaw that enables management of Nebius AI Cloud resources directly from your development environment.
+
+## Overview
+
+The Nebius Skill provides seamless integration with Nebius AI Cloud for:
+- Infrastructure provisioning
+- Model deployment
+- Resource management
+- Cost monitoring
+- Team collaboration
+
+## Features
+
+- **Dual Compatibility** — Works with Claude Code and OpenClaw
+- **CLI Integration** — Full command-line control
+- **Infrastructure as Code** — Define and deploy infra via code
+- **Multi-Environment** — Dev, staging, production support
+- **Cost Optimization** — Monitor and optimize cloud spending
+- **Team Management** — Share resources and manage access
+
+## Installation
+
+### For Claude Code
+
+```bash
+# Install as Claude Code skill
+claude-code install nebius-skill
+```
+
+### For OpenClaw
+
+```bash
+npm install @openclaw/nebius-skill
+```
+
+## Quick Start
+
+### Deploy a Model
+
+```bash
+nebius deploy --model gpt-3.5-turbo --region us-west-2 --name my-api
+```
+
+### Check Status
+
+```bash
+nebius status --deployment my-api
+```
+
+### Scale Resources
+
+```bash
+nebius scale my-api --replicas 10 --gpu-type a100
+```
+
+## Common Tasks
+
+### Provision GPU Cluster
+```bash
+nebius provision-cluster \
+  --size 10 \
+  --gpu-type a100 \
+  --region us-west-2 \
+  --name ml-cluster
+```
+
+### Deploy Nemotron Model
+```bash
+nebius deploy-nemotron \
+  --cluster ml-cluster \
+  --replicas 3
+```
+
+### Monitor Costs
+```bash
+nebius costs --period monthly --breakdown by-model
+```
+
+### Manage Team Access
+```bash
+nebius team add --email team@example.com --role developer
+```
+
+## Supported Resources
+
+- GPU clusters
+- Model deployments
+- Databases
+- Storage buckets
+- Load balancers
+- Monitoring & logging
+
+## Integration Examples
+
+### In Claude Code Workflow
+
+```typescript
+// Use Nebius directly in Claude Code
+const nebius = require('nebius-skill');
+const cluster = await nebius.provision({
+  size: 10,
+  gpuType: 'a100'
+});
+```
+
+### In OpenClaw Agents
+
+```javascript
+const agent = new Agent({
+  tools: [nebiusSkill],
+  prompt: 'Deploy this model to Nebius for me'
+});
+```
+
+## Configuration
+
+Store credentials in `.env`:
+
+```
+NEBIUS_API_KEY=your_api_key
+NEBIUS_ORGANIZATION=your_org
+NEBIUS_REGION=us-west-2
+```
+
+## Troubleshooting
+
+### Connection Issues
+- Verify API key is valid
+- Check network connectivity
+- Ensure correct region is specified
+
+### Deployment Failures
+- Check resource quotas
+- Verify GPU availability
+- Review deployment logs
+
+## Links
+
+- **Repository**: [github.com/opencolin/nebius-skill](https://github.com/opencolin/nebius-skill)
+- **Nebius Docs**: [nebius.ai/docs](https://nebius.ai/docs)
+- **Claude Code**: [Get Claude Code](https://claude.com/code)
+- **OpenClaw**: [github.com/opencolin/openclaw](https://github.com/opencolin/openclaw)
+
+---
+
+*Manage your Nebius AI Cloud infrastructure from Claude Code or OpenClaw.*

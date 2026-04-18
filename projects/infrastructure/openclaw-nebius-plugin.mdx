@@ -1,0 +1,56 @@
+---
+title: OpenClaw Nebius Plugin
+description: Nebius Token Factory provider plugin
+---
+
+# 🔌 OpenClaw Nebius Plugin
+
+**Nebius Token Factory provider plugin for OpenClaw — 44+ open-source models via a single endpoint**
+
+Access 44+ open-source models through Nebius Token Factory as an OpenClaw provider.
+
+## Overview
+
+This plugin connects OpenClaw to Nebius Token Factory, giving you access to a vast library of models including Nemotron, Llama, Mistral, and many more.
+
+## Features
+
+- **44+ Models** — Instant access to open-source models
+- **Single Endpoint** — Simplified integration
+- **Cost Efficient** — Competitive pricing
+- **High Performance** — GPU-optimized inference
+- **Easy Switching** — Change models without code changes
+
+## Supported Models
+
+- Nebius Nemotron (various sizes)
+- Meta Llama (2, 3, 3.1)
+- Mistral models
+- Other open-source models
+
+## Installation
+
+```bash
+npm install @openclaw/nebius-plugin-token-factory
+```
+
+## Configuration
+
+```javascript
+const openClaw = require('openclaw');
+const nebiusPlugin = require('@openclaw/nebius-plugin-token-factory');
+
+const agent = new openClaw.Agent({
+  provider: nebiusPlugin,
+  model: 'nemotron-4.5-vision',
+  apiKey: process.env.NEBIUS_API_KEY
+});
+```
+
+## Links
+
+- **Repository**: [github.com/opencolin/openclaw-nebius-plugin](https://github.com/opencolin/openclaw-nebius-plugin)
+
+---
+
+*Access 44+ open-source models with the Nebius Token Factory plugin for OpenClaw.*

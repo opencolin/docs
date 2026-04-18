@@ -1,0 +1,89 @@
+---
+title: OpenClaw Deploy
+description: Deploy OpenClaw AI agents with Token Factory and Nebius Cloud
+---
+
+# 🚀 OpenClaw Deploy
+
+**Deploy OpenClaw AI agents with Token Factory and Nebius Cloud**
+
+Production-ready deployment of OpenClaw agents with integrated token management and Nebius infrastructure.
+
+## Overview
+
+OpenClaw Deploy is your complete deployment solution for AI agents, integrating:
+- Token Factory for agent economics
+- Nebius Cloud infrastructure
+- Multi-environment support
+- Team collaboration
+- Cost optimization
+
+## Features
+
+- **One-Click Deploy** — Deploy agents in seconds
+- **Token Integration** — Monetize your agents
+- **Multi-Environment** — Dev, staging, production
+- **Auto-Scaling** — Handle variable demand
+- **Monitoring** — Built-in observability
+- **Rollback** — Safe deployments with easy rollback
+
+## Quick Start
+
+```bash
+git clone https://github.com/opencolin/openclaw-deploy
+cd openclaw-deploy
+npm install
+npm run deploy
+```
+
+## Deployment Options
+
+### Local Deployment
+
+```bash
+openclaw-deploy local --agent my-agent --port 3000
+```
+
+### Cloud Deployment
+
+```bash
+openclaw-deploy cloud \
+  --agent my-agent \
+  --provider nebius \
+  --region us-west-2 \
+  --replicas 3
+```
+
+### Token Factory Integration
+
+```bash
+openclaw-deploy cloud \
+  --agent my-agent \
+  --token-enabled \
+  --price 0.001 \
+  --billing-period monthly
+```
+
+## Environment Management
+
+Deploy to multiple environments:
+
+```bash
+# Development
+openclaw-deploy dev --agent my-agent
+
+# Staging
+openclaw-deploy staging --agent my-agent
+
+# Production
+openclaw-deploy prod --agent my-agent --replicas 10
+```
+
+## Links
+
+- **Repository**: [github.com/opencolin/openclaw-deploy](https://github.com/opencolin/openclaw-deploy)
+- **OpenClaw**: [github.com/opencolin/openclaw](https://github.com/opencolin/openclaw)
+
+---
+
+*Deploy and monetize your AI agents with OpenClaw Deploy.*

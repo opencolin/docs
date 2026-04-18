@@ -1,0 +1,111 @@
+{
+  "name": "Colin's Projects",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light.svg"
+  },
+  "favicon": "/favicon.ico",
+  "colors": {
+    "primary": "#0D9373",
+    "light": "#07C983",
+    "dark": "#0D9373",
+    "anchors": {
+      "from": "#0D9373",
+      "to": "#07C983"
+    }
+  },
+  "topbarCtaButton": {
+    "name": "GitHub",
+    "url": "https://github.com/opencolin"
+  },
+  "topbarLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/opencolin"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://x.com/dablclaw"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Community",
+      "icon": "slack",
+      "url": "https://dabl.club"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/opencolin"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Welcome",
+      "pages": [
+        "introduction",
+        "about"
+      ]
+    },
+    {
+      "group": "Latest Projects",
+      "pages": [
+        "projects/latest/dockingstation",
+        "projects/latest/openengineer",
+        "projects/latest/minions",
+        "projects/latest/codeview"
+      ]
+    },
+    {
+      "group": "AI & Agents",
+      "pages": [
+        "projects/ai/openclaw",
+        "projects/ai/openclaude",
+        "projects/ai/nebius-skill",
+        "projects/ai/contree-skill",
+        "projects/ai/openclaw-nebius"
+      ]
+    },
+    {
+      "group": "Developer Tools",
+      "pages": [
+        "projects/tools/opencode-cloud",
+        "projects/tools/codex-nebius",
+        "projects/tools/accenture-adm-crew"
+      ]
+    },
+    {
+      "group": "Cloud & Infrastructure",
+      "pages": [
+        "projects/infrastructure/openclaw-deploy",
+        "projects/infrastructure/openclaw-nebius-plugin",
+        "projects/infrastructure/nebius-build-site"
+      ]
+    },
+    {
+      "group": "Community & Events",
+      "pages": [
+        "projects/community/clawcamp-site",
+        "projects/community/frontier-tower-newsletter",
+        "projects/community/ethyosemite",
+        "projects/community/alamosquare-house"
+      ]
+    },
+    {
+      "group": "Web & Creative",
+      "pages": [
+        "projects/web/goldenhour",
+        "projects/web/waitless",
+        "projects/web/muralcanvas",
+        "projects/web/muglife"
+      ]
+    },
+    {
+      "group": "Archive",
+      "pages": [
+        "projects/archive"
+      ]
+    }
+  ]
+}

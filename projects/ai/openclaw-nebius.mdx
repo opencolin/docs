@@ -1,0 +1,153 @@
+---
+title: OpenClaw + Nebius
+description: Provider plugin, deployment UI, and Claude Code skill
+---
+
+# 🤖 OpenClaw + Nebius
+
+**OpenClaw + Nebius: provider plugin, deployment UI, and Claude Code skill**
+
+Complete integration between OpenClaw and Nebius AI Cloud for powerful agent deployment.
+
+## Overview
+
+This project brings together OpenClaw's agent framework with Nebius AI Cloud infrastructure. Deploy agents with:
+- Multiple GPU options
+- Cost optimization
+- Team collaboration
+- Production reliability
+
+## Components
+
+### Provider Plugin
+OpenClaw provider for Nebius that handles:
+- Model selection and deployment
+- GPU resource allocation
+- Auto-scaling
+- Cost monitoring
+
+### Deployment UI
+Web-based dashboard for:
+- Deploying agents
+- Managing resources
+- Monitoring performance
+- Viewing costs
+
+### Claude Code Skill
+Integrate with Claude Code for:
+- Quick deployments
+- Infrastructure management
+- Monitoring
+- Team collaboration
+
+## Getting Started
+
+### Installation
+
+```bash
+npm install @openclaw/nebius-plugin @openclaw/nebius-ui @openclaw/nebius-skill
+```
+
+### Basic Setup
+
+```javascript
+const openClaw = require('openclaw');
+const nebiusPlugin = require('@openclaw/nebius-plugin');
+
+const agent = new openClaw.Agent({
+  provider: nebiusPlugin,
+  model: 'claude-3-opus',
+  resources: {
+    gpu: 'a100',
+    replicas: 3
+  }
+});
+```
+
+## Features
+
+- **Multi-GPU Support** — A100, H100, etc.
+- **Auto-Scaling** — Adjust replicas based on demand
+- **Cost Tracking** — Detailed breakdown of expenses
+- **Model Options** — 40+ models via Nebius
+- **Team Access** — Share agents across team
+- **Monitoring** — Real-time performance metrics
+
+## Deployment UI
+
+Access at `http://localhost:3000` after starting the server:
+
+- Deploy agents visually
+- Configure resources
+- Monitor metrics
+- Manage team access
+- View costs and usage
+
+## CLI Commands
+
+### Deploy an Agent
+
+```bash
+openclaw deploy \
+  --agent my-agent \
+  --provider nebius \
+  --model claude-3-opus \
+  --gpu a100 \
+  --replicas 3
+```
+
+### Scale Resources
+
+```bash
+openclaw scale my-agent --replicas 10 --gpu h100
+```
+
+### View Metrics
+
+```bash
+openclaw metrics my-agent --period 7d
+```
+
+### Manage Team
+
+```bash
+openclaw team add --email alice@company.com --role admin
+```
+
+## Architecture
+
+```
+OpenClaw Agent
+    ↓
+Nebius Plugin
+    ↓
+[Provider Selection]
+    ↓
+Nebius Infrastructure
+```
+
+## Cost Optimization
+
+- Pay only for compute time
+- Auto-scale down during low usage
+- Batch jobs for efficiency
+- Reserved capacity options
+
+## Monitoring
+
+Track agent performance with:
+- Request latency
+- Token usage
+- Error rates
+- GPU utilization
+- Cost per request
+
+## Links
+
+- **Repository**: [github.com/opencolin/openclaw-nebius](https://github.com/opencolin/openclaw-nebius)
+- **OpenClaw**: [github.com/opencolin/openclaw](https://github.com/opencolin/openclaw)
+- **Nebius**: [nebius.ai](https://nebius.ai)
+
+---
+
+*Deploy powerful agents to Nebius infrastructure with OpenClaw.*
