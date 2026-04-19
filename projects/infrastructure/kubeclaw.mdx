@@ -1,0 +1,140 @@
+---
+title: KubeClaw
+description: Production-ready Kubernetes deployment for OpenClaw
+---
+
+# 🐙 KubeClaw
+
+**Production-ready toolkit for deploying OpenClaw/NemoClaw on Nebius Managed Kubernetes**
+
+Complete Helm charts, GPU configuration, monitoring, and security hardening for running AI agents at scale.
+
+## Overview
+
+KubeClaw provides everything needed to deploy OpenClaw agents to production Kubernetes clusters on Nebius:
+- Pre-configured Helm charts
+- GPU resource optimization
+- Built-in monitoring and observability
+- Security hardening and best practices
+- Auto-scaling configuration
+- Cost optimization settings
+
+## Features
+
+- **Helm Charts** — Deploy with one command
+- **GPU Support** — Optimized for A100, H100, and other GPUs
+- **Monitoring** — Prometheus, Grafana, and logs
+- **Security** — RBAC, network policies, secrets management
+- **Auto-Scaling** — Handle variable demand automatically
+- **Cost Optimization** — Spot instances and resource limits
+
+## Quick Start
+
+```bash
+git clone https://github.com/opencolin/kubeclaw
+cd kubeclaw
+
+# Add Helm repository
+helm repo add openclaw https://charts.openclaw.ai
+helm repo update
+
+# Install KubeClaw
+helm install openclaw openclaw/kubeclaw \
+  --namespace openclaw \
+  --values values.yaml
+```
+
+## Configuration
+
+### GPU Configuration
+
+```yaml
+# values.yaml
+gpu:
+  type: a100  # or h100
+  count: 8
+  memory: 40Gi
+```
+
+### Auto-Scaling
+
+```yaml
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 20
+  targetCPU: 80
+  targetMemory: 85
+```
+
+### Monitoring
+
+```yaml
+monitoring:
+  prometheus: true
+  grafana: true
+  loki: true
+```
+
+## Components
+
+### Helm Chart
+Main deployment chart with all configurations and defaults.
+
+### GPU Config
+Optimized settings for different GPU types and workloads.
+
+### Monitoring Stack
+Prometheus, Grafana, and Loki for observability.
+
+### Security Policies
+Network policies, RBAC, and pod security standards.
+
+### Examples
+Real-world deployment configurations.
+
+## Networking
+
+- Internal service discovery
+- Ingress configuration
+- Load balancing
+- Network policies
+
+## Security
+
+- RBAC configuration
+- Secret management
+- Pod security policies
+- Network isolation
+- TLS/mTLS support
+
+## Troubleshooting
+
+Common issues and solutions:
+
+### Pod Scheduling Issues
+Check GPU availability and node selectors.
+
+### Memory Issues
+Adjust request/limit values in values.yaml.
+
+### Networking Issues
+Verify network policies and ingress configuration.
+
+## Performance Tuning
+
+- GPU memory allocation
+- Batch size optimization
+- Request parallelization
+- Cache configuration
+
+## Links
+
+- **Repository**: [github.com/opencolin/kubeclaw](https://github.com/opencolin/kubeclaw)
+- **Helm Charts**: [charts.openclaw.ai](https://charts.openclaw.ai)
+- **Kubernetes Docs**: [kubernetes.io](https://kubernetes.io)
+- **Nebius Docs**: [nebius.ai](https://nebius.ai)
+
+---
+
+*Deploy OpenClaw agents to production Kubernetes with KubeClaw.*

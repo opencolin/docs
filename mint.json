@@ -51,7 +51,9 @@
     {
       "group": "Latest Projects",
       "pages": [
+        "projects/latest/dockingstation-cloud",
         "projects/latest/dockingstation",
+        "projects/latest/agentic-engineering",
         "projects/latest/openengineer",
         "projects/latest/minions",
         "projects/latest/codeview"
@@ -78,6 +80,7 @@
     {
       "group": "Cloud & Infrastructure",
       "pages": [
+        "projects/infrastructure/kubeclaw",
         "projects/infrastructure/openclaw-deploy",
         "projects/infrastructure/openclaw-nebius-plugin",
         "projects/infrastructure/nebius-build-site"
