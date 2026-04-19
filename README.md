@@ -90,15 +90,33 @@ netlify deploy --prod
 
 ## Project Information
 
-This documentation showcases projects including:
+This documentation showcases 20+ projects including:
 
-- **OpenClaw** — Personal AI assistant framework
-- **OpenClaude** — Claude Code for any LLM
-- **Dockingstation** — AI development container
-- **OpenEngineer** — Agent harness framework
-- **Minions** — Agentic engineering reference
-- **Nebius Skill** — Cloud infrastructure integration
-- And many more...
+### Latest (2026)
+- **Dockingstation Cloud** — Cloud-hosted AI development with 30+ tools
+- **Dockingstation** — One container with ForgeCode, Claude Code, Gemini, Copilot, Aider, Goose, and 24+ more AI coding agents
+- **Agentic Engineering** — Production-ready patterns and infrastructure for autonomous agents
+- **OpenEngineer (omo)** — The best agent harness framework
+- **Minions** — Agentic engineering reference implementation
+- **CodeView** — View sessions on smart glasses
+
+### AI & Agents
+- **OpenClaw** — Personal AI assistant for any OS/platform
+- **OpenClaude** — Claude Code for any LLM (OpenAI, Gemini, DeepSeek, Ollama)
+- **Nebius Skill** — Manage Nebius AI Cloud via CLI
+- **ConTree Skill** — Sandboxed execution with Git-like branching
+
+### Infrastructure & Deployment
+- **KubeClaw** — Production Kubernetes deployment with Helm charts and monitoring
+- **OpenClaw Deploy** — Deploy agents with Token Factory integration
+- **OpenClaw + Nebius** — Complete integration suite
+- **Nebius Plugin** — Access 44+ open-source models
+
+### Community & Tools
+- **ClawCamp Site** — Community platform
+- **Frontier Tower Newsletter** — Community updates
+- **ETH Yosemite** — Event site
+- **And more...**
 
 ## Contributing
 
