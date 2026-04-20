@@ -94,9 +94,9 @@ This documentation showcases 20+ projects including:
 
 ### Latest (2026)
 - **Dockingstation Cloud** — Cloud-hosted AI development with 30+ tools
-- **Dockingstation** — One container with ForgeCode, Claude Code, Gemini, Copilot, Aider, Goose, and 24+ more AI coding agents
+- **🖥️ Dockingstation** — One container. 30 tools. Every AI coding agent — ForgeCode, Claude Code, Gemini, Codex, Copilot, Goose, Aider, Crush, Amp, Junie, and 15 more. Web dashboard, browser terminal, JSON API.
 - **Agentic Engineering** — Production-ready patterns and infrastructure for autonomous agents
-- **OpenEngineer (omo)** — The best agent harness framework
+- **🔨 OpenEngineer** — omo; the best agent harness - previously oh-my-opencode
 - **Minions** — Agentic engineering reference implementation
 - **CodeView** — View sessions on smart glasses
 
